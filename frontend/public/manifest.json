@@ -1,0 +1,17 @@
+{
+  "name": "SteelVision AI — Strip Surface Inspection",
+  "short_name": "SteelVision",
+  "description": "AI surface defect detection for hot-rolled steel strips",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101c29",
+  "theme_color": "#101c29",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "classifier": {
+    "evaluated_model": "classifier_retrained_nov12.pth",
+    "split": "test",
+    "n_samples": 180,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "detector": {
+    "evaluated_model": "detector.pt (YOLO26n)",
+    "architecture": "YOLO26n",
+    "parameters": "2,390,950",
+    "file_size_mb": 5.22,
+    "split": "val",
+    "n_samples": 300,
+    "map50": 0.8041,
+    "map50_95": 0.4620,
+    "precision": 0.7140,
+    "recall": 0.8070,
+    "per_class_map50": {
+      "Crazing": 0.6170,
+      "Inclusion": 0.8490,
+      "Patches": 0.9150,
+      "Pitted surface": 0.8660,
+      "Rolled-in scale": 0.6210,
+      "Scratches": 0.9570
+    },
+    "inference_ms_gpu_t4": 12.1,
+    "fps_gpu": 83
+  },
+  "note": "Classifier: 6-class ResNet-50 (classifier_retrained_nov12.pth) with 100.0% test accuracy. Detector: YOLO26n (detector.pt, 2.39M params, 5.22MB) trained 150 epochs on NEU-DET, evaluated on val split (Tesla T4 GPU): 80.41% mAP@0.5, 83 FPS."
+}

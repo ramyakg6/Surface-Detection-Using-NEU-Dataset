@@ -1,0 +1,33 @@
+# .gitignore
+
+data/
+models/
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.h5
+*.log
+.env
+frontend/node_modules/
+frontend/dist/
+inspections.db
+backend/storage/
+backend/.pytest_cache/
+.pytest_cache/
+venv/
+reports/
+models.zip
+neu_det_dataset.zip
+models_backup/
+runs/
+tmp_uploads/
+*.pth
+
+# Large archives, backups, and temp run outputs
+models.zip
+neu_det_dataset.zip
+models_backup/
+runs/
+tmp_uploads/
+*.pth

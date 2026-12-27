@@ -1,0 +1,27 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - CLASSIFIER_WEIGHTS=models/classifier_retrained_nov12.pth
+      - DETECTOR_WEIGHTS=models/detector.pt
+      - JWT_SECRET=change-this-secret-before-use
+    volumes:
+      - ./inspections.db:/app/inspections.db
+      - ./backend/storage:/app/backend/storage
+      - ./models:/app/models:ro
+      - ./data:/app/data:ro
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
